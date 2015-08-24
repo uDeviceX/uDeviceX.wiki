@@ -4,7 +4,7 @@ TODO LIST
 
 * FSI for Cells (DR)
 * Inter-cells forces (DR)
-* Couette flow branch (SL)
+* Hack/branch for a Couette flow problem branch (SL)
 * Sparse subdomain-to-rank mapping for irregular geometries (DR)
-* Optical tweezers test for RBC (SL)
+* Hack/branch for RBC optical tweezers (SL)
 * Consolidation of balaprep (load balancer) (PH)
