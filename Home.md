@@ -8,4 +8,3 @@ TODO LIST
 * Sparse subdomain-to-rank mapping for irregular geometries (DR)
 * Hack/branch for the RBC optical tweezers test (SL)
 * Consolidation of balaprep (load balancer) (PH)
-* 
