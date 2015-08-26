@@ -1,7 +1,7 @@
 Welcome to the uDeviceX wiki!
 
 ### Software features, TODO LIST:
-* **FSI for Cells (DR)**
+* **Faster FSI code (DR)**
 * **Hack/branch for a Couette flow problem test (SL)**
 * **Consolidation, improvement of balaprep (PH)**
 * Inter-cells forces 
